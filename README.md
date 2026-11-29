@@ -4,7 +4,7 @@ Recommender for e-commerce ("Recommended for you", "Similar products", cold-star
 family of systems used by Amazon, Netflix and Daraz. Runs end to end: data -> tuning -> honest
 evaluation -> FastAPI service -> tests -> Docker.
 
-## How it works
+#### How it works
 | Component | Technique | Why |
 |---|---|---|
 | Collaborative filtering | Truncated SVD on the user-item matrix | learns taste from behaviour |

@@ -39,7 +39,7 @@ Ratings >= 4 are treated as positive interactions; users/items with too little d
 | POST | `/items` | **add a new product immediately**, no retraining |
 | GET | `/health` | real model state (loaded, size, trained_at, items added since training) |
 
-## Evaluation protocol (no leakage)
+#### Evaluation protocol (no leakage)
 Per user, by time: last 3 interactions = **test**, the 3 before = **validation**, the rest = train.
 1. Hyper-parameters (33 `alpha` x `pop_weight` combos x 3 factor sizes) are picked on **validation** only.
 2. The **test** split is touched once, with a model that has seen train + validation.

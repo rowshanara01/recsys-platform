@@ -5,7 +5,7 @@ family of systems used by Amazon, Netflix and Daraz. Runs end to end: data -> tu
 evaluation -> FastAPI service -> tests -> Docker.
 
 #### How it works
-| Component | Technique | Why |
+| Component | Technique | Why is |
 |---|---|---|
 | Collaborative filtering | Truncated SVD on the user-item matrix | learns taste from behaviour |
 | Content-based | TF-IDF (cleaned text, bigrams) on product descriptions | works for new / niche items |

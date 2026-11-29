@@ -81,7 +81,7 @@ How to read this honestly:
 - Model file is a pickle: load only files you trained yourself, with the same scikit-learn version
   (a warning is raised on mismatch).
 
-## Production roadmap
+#### Production roadmap
 1. ALS (`implicit`) or a two-tower neural model; ANN retrieval stage
 2. Re-ranking for diversity, stock and business rules
 3. Nightly retrain (Airflow / GitHub Actions), model registry

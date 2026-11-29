@@ -1,0 +1,9 @@
+.git
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+tests/
+models/*.joblib
+models/metrics.json
+*.zip

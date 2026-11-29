@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+models/*.joblib
+models/metrics.json
+ml-latest-small/

@@ -25,7 +25,7 @@ Docker: `docker build -t recsys . && docker run -p 8000:8000 recsys`
 
 #### Use real data (MovieLens)
 ```bash
-# download + unzip ml-latest-small from https://grouplens.org/datasets/movielens/ (needs ratings.csv + movies.csv)
+#### download + unzip ml-latest-small from https://grouplens.org/datasets/movielens/ (needs ratings.csv + movies.csv)
 python -m src.train --dataset movielens --path ./ml-latest-small
 ```
 Ratings >= 4 are treated as positive interactions; users/items with too little data are filtered.

@@ -55,7 +55,7 @@ Held-out TEST results on the bundled synthetic data (K=10):
 | popularity | 0.050 | 0.166 | 0.119 ± 0.003 | 4% |
 | content | 0.010 | 0.032 | 0.021 ± 0.001 | 100% |
 | cf | 0.054 | 0.180 | 0.133 ± 0.004 | 25% |
-| hybrid | 0.056 | 0.187 | 0.140 ± 0.004 | 36% |
+| hybrid or remote | 0.056 | 0.187 | 0.140 ± 0.004 | 36% |
 
 How to read this honestly:
 - The synthetic data is deliberately noisy (45% of interactions fall outside a user's favourite categories,

@@ -14,7 +14,7 @@ evaluation -> FastAPI service -> tests -> Docker.
 
 One scoring code path serves evaluation, known users, brand-new visitors and the API.
 
-## Quick start
+#### Quick start
 ```bash
 pip install -r requirements-dev.txt
 python -m src.train                  # tune on validation, test once, save models/recommender.joblib

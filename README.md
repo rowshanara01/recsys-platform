@@ -76,7 +76,7 @@ How to read this honestly:
   in your catalog DB and include it in the next retrain. Its collaborative vector is only an estimate from
   similar products, so quality depends on the description text.
 - ****MovieLens loader** is tested on files in the same format, not on the real download.
-- **Docker image** has not been built in the environment this was developed in (no Docker there). The pinned
+- ****Docker image** has not been built in the environment this was developed in (no Docker there). The pinned
   `requirements.lock` was verified in a clean Python 3.12 virtualenv (install, `pip check`, train, serve).
 - Model file is a pickle: load only files you trained yourself, with the same scikit-learn version
   (a warning is raised on mismatch).

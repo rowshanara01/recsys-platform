@@ -65,7 +65,7 @@ How to read this honestly:
 - These are offline numbers on synthetic data. Run on MovieLens or your own orders before quoting any figure,
   and A/B test (CTR, conversion) before trusting it.
 
-#### Performance (measured)
+#### Performance (measured) ####
 50,000 products, single thread, one request at a time: about 12 ms median, 16 ms p95 for
 `/recommend`, `/recommend` (history) and `/similar`. Top-K uses `argpartition`; hot users are cached.
 

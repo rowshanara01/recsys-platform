@@ -72,7 +72,7 @@ How to read this honestly:
 #### Known limitations
 - **Scale:** scoring is linear in catalog size. Fine for tens of thousands of items; for millions you need a
   candidate-generation stage (ANN such as FAISS) before this ranker. Not implemented.
-- **`POST /items` is in-memory.** The item is lost on restart and not shared between uvicorn workers; store it
+- ****`POST /items` is in-memory.** The item is lost on restart and not shared between uvicorn workers; store it
   in your catalog DB and include it in the next retrain. Its collaborative vector is only an estimate from
   similar products, so quality depends on the description text.
 - **MovieLens loader** is tested on files in the same format, not on the real download.

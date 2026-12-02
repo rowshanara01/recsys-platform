@@ -30,7 +30,7 @@ python -m src.train --dataset movielens --path ./ml-latest-small
 ```
 Ratings >= 4 are treated as positive interactions; users/items with too little data are filtered.
 
-#### Endpoints
+#### Endpoints ####
 | Method | Path | What | ####
 |---|---|---|
 | GET | `/recommend/{user_id}?k=10` | personalised list, seen items excluded; unknown user -> popularity fallback |
